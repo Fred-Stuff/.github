@@ -4,7 +4,7 @@
 
 ### Practical software and tooling, built to be documented, checked and reused
 
-![Projects](https://img.shields.io/badge/projects-1-2ea44f?style=for-the-badge)
+![Projects](https://img.shields.io/badge/projects-2-2ea44f?style=for-the-badge)
 ![Visibility](https://img.shields.io/badge/repositories-private_for_now-6e7681?style=for-the-badge)
 ![Workflow](https://img.shields.io/badge/workflow-issue_→_branch_→_PR-0969da?style=for-the-badge&logo=github&logoColor=white)
 ![Review](https://img.shields.io/badge/merge-owner_approved-8250df?style=for-the-badge)
@@ -21,12 +21,11 @@ Fred-Stuff is a small organization that builds practical tools and keeps them in
 flowchart TB
     O(("🧰<br/>Fred-Stuff"))
     O --> H["🛠️ HelperScripts<br/>tools, scripts, templates"]
-    O -.-> N1["📦 next project"]
-    O -.-> N2["📦 next project"]
-    O -.-> N3["📦 ..."]
+    O --> T["🧩 repo-template<br/>where every repository starts"]
+    T -.creates.-> N1["📦 next project"]
+    T -.creates.-> N2["📦 ..."]
     style N1 stroke-dasharray: 4 4
     style N2 stroke-dasharray: 4 4
-    style N3 stroke-dasharray: 4 4
 ```
 
 ---
@@ -36,7 +35,8 @@ flowchart TB
 | | Project | What it is | Status |
 |---|---|---|---|
 | 🛠️ | **HelperScripts** | A collection of 54 small tools - Python desktop and command-line helpers, shell and Windows scripts, setup scripts, SQL and templates - sharing one layout and one set of shared modules | 🔒 Private |
-| ➕ | *Your next project here* | New repositories are added to this table when they are created | 🌱 Planned |
+| 🧩 | **repo-template** | The starting point of every new repository: its structure (hooks, workflows, issue forms, pull request template), the project board that tracks it, and a tool that creates both in one run | 🔒 Private |
+| ➕ | *Your next project here* | New repositories start from repo-template and are added to this table when they are created | 🌱 Planned |
 
 <details>
 <summary><b>🛠️ HelperScripts in more detail</b></summary>
@@ -61,6 +61,27 @@ flowchart LR
     G --> E
     E --> M["Common modules"]
     T["Manifest .toml"] -.describes.-> S
+```
+
+</details>
+
+<details>
+<summary><b>🧩 repo-template in more detail</b></summary>
+
+<br>
+
+| | Part | What it is |
+|---|---|---|
+| 📁 | **Repository structure** | Commit hooks, issue forms, a pull request template, and workflows that link commits to issues and check every change for leaked secrets |
+| 📋 | **Project board** | Status columns, sprints, priority and effort, roadmap and the views a team needs, the same on every project |
+| 🚀 | **One-run deploy** | A tool that creates the repository, its labels, settings, board and first commit; it shows a plan first and never overwrites what exists |
+
+```mermaid
+flowchart LR
+    T["🧩 repo-template"] --> P["📝 Plan<br/>nothing written"]
+    P --> A["🚀 Apply"]
+    A --> R["📁 Repository<br/>labels, settings, first commit"]
+    A --> B["📋 Board<br/>fields, views, sprints"]
 ```
 
 </details>
