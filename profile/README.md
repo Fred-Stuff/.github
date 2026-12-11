@@ -29,6 +29,9 @@ A small organization that builds practical tools and keeps them in good order: e
 | 🧩 | **repo-template** | The starting point of every new repository: its structure (hooks, workflows, issue forms, pull request template), the project board that tracks it, and a tool that creates both in one run | 
 <!-- | ➕ | *Your next project here* | New repositories start from repo-template and are added to this table when they are created |  -->
 
+<br>
+
+
 <details>
 <summary><b>🛠️ HelperScripts in more detail</b></summary>
 
@@ -73,12 +76,10 @@ Nothing reaches the main branch without a trail and a check.
 
 ```mermaid
 flowchart LR
-    I["📝 Issue + Branch <br/>"] --> W["🔧 Checkpoint <br>commits<br/>"]
-    W --> P["📬 Pull request"]
+    I["📝 Issue + Branch <br/> checkpoint commits"] --> P["📬 Pull request"]
     P --> Q{"✅ Checks"}
-    Q -->|pass| R["👀 Review"]
-    Q -->|fail| W
-    R --> M(["🚀 Merge"])
+    Q -->|fail| P
+    Q --> M(["🚀 Review & Merge"])
 ```
 
 ## 📏 Principles
