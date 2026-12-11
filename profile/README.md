@@ -103,6 +103,5 @@ flowchart LR
 
 [Contributing](https://github.com/Fred-Stuff/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Fred-Stuff/.github/blob/main/SECURITY.md) · [Code of Conduct](https://github.com/Fred-Stuff/.github/blob/main/CODE_OF_CONDUCT.md)
 
-<sub>**Fred-Stuff** · practical tools, built to last</sub>
 
 </div>
