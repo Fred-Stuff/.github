@@ -14,7 +14,7 @@
 
 ## 🌍 About
 
-Fred-Stuff is a small organization that builds practical tools and keeps them in good order: each project has a clear purpose, written documentation, automated checks and a reviewed history.
+A small organization that builds practical tools and keeps them in good order: each project has a clear purpose, written documentation, automated checks and a reviewed history.
 
 <br>
 <br>
@@ -23,11 +23,11 @@ Fred-Stuff is a small organization that builds practical tools and keeps them in
 
 ## 📦 Projects
 
-| | Project | What it is | Status |
-|---|---|---|---|
-| 🛠️ | **HelperScripts** | A collection of 54 small tools - Python desktop and command-line helpers, shell and Windows scripts, setup scripts, SQL and templates - sharing one layout and one set of shared modules | 🔒 Private |
-| 🧩 | **repo-template** | The starting point of every new repository: its structure (hooks, workflows, issue forms, pull request template), the project board that tracks it, and a tool that creates both in one run | 🔒 Private |
-<!-- | ➕ | *Your next project here* | New repositories start from repo-template and are added to this table when they are created | 🌱 Planned | -->
+| | Project | What it is |
+|---|---|---|
+| 🛠️ | **HelperScripts** | A collection of 54 small tools - Python desktop and command-line helpers, shell and Windows scripts, setup scripts, SQL and templates - sharing one layout and one set of shared modules | 
+| 🧩 | **repo-template** | The starting point of every new repository: its structure (hooks, workflows, issue forms, pull request template), the project board that tracks it, and a tool that creates both in one run | 
+<!-- | ➕ | *Your next project here* | New repositories start from repo-template and are added to this table when they are created |  -->
 
 <details>
 <summary><b>🛠️ HelperScripts in more detail</b></summary>
