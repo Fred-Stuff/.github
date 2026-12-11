@@ -77,7 +77,7 @@ Nothing reaches the main branch without a trail and a check.
 ```mermaid
 flowchart LR
     I["📝 Issue + Branch <br/> checkpoint commits"] --> P["📬 Pull request"]
-    P --> Q{"✅ Checks"}
+    P -->|pass| Q{"✅ Checks"}
     Q -->|fail| P
     Q --> M(["🚀 Review & Merge"])
 ```
